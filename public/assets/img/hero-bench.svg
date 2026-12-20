@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#fbf6ee" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <!-- workbench mat -->
+  <rect width="400" height="340" fill="#1f2b45"/>
+  <rect width="400" height="340" fill="url(#grid)"/>
+  <circle cx="330" cy="60" r="120" fill="#b3361f" opacity=".12"/>
+  <circle cx="60" cy="300" r="90" fill="#fbf6ee" opacity=".05"/>
+
+  <!-- frame, front -->
+  <g fill="url(#lens)" stroke="#fbf6ee" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="80" y="128" width="104" height="76" rx="32"/>
+    <rect x="216" y="128" width="104" height="76" rx="32"/>
+  </g>
+  <g fill="none" stroke="#fbf6ee" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M184 152q16-15 32 0"/>
+    <!-- right temple, still attached -->
+    <path d="M320 146h12l22-62q3-9 12-10"/>
+    <!-- left hinge stub, arm missing -->
+    <path d="M80 146h-12"/>
+  </g>
+  <!-- lens glints -->
+  <g stroke="#fbf6ee" stroke-width="4" stroke-linecap="round" opacity=".55">
+    <path d="M100 150l14-12M106 166l24-20"/>
+    <path d="M236 150l14-12M242 166l24-20"/>
+  </g>
+
+  <!-- the detached temple arm -->
+  <path d="M42 254l92-24q12-3 18 6l6 10" fill="none" stroke="#fbf6ee" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 300h40M66 312h24" stroke="#fbf6ee" stroke-width="3" stroke-linecap="round" opacity=".18"/>
+
+  <!-- tiny hinge screw -->
+  <circle cx="166" cy="262" r="6" fill="#f0b49f"/>
+  <path d="M162 262h8" stroke="#1f2b45" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- precision screwdriver -->
+  <g transform="rotate(12 300 288)">
+    <path d="M176 288H262" stroke="#c9c2b4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M170 288h8" stroke="#c9c2b4" stroke-width="3" stroke-linecap="round"/>
+    <rect x="260" y="276" width="86" height="24" rx="10" fill="#b3361f"/>
+    <path d="M276 282v12M290 282v12M304 282v12" stroke="#8f2915" stroke-width="3" stroke-linecap="round"/>
+    <rect x="340" y="279" width="16" height="18" rx="6" fill="#fbf6ee"/>
+  </g>
+
+  <!-- sparkle -->
+  <g stroke="#f0b49f" stroke-width="3.5" stroke-linecap="round">
+    <path d="M352 196v18M343 205h18"/>
+    <path d="M58 92v12M52 98h12"/>
+  </g>
+</svg>
